@@ -1,0 +1,32 @@
+[
+  {
+    "file": "/home/main/engine/C-lib/src/string.c",
+    "arguments": [
+      "/usr/bin/gcc",
+      "-O2",
+      "-fPIC",
+      "-c",
+      "/home/main/engine/C-lib/src/string.c",
+      "-o",
+      "/home/main/engine/C-lib/build/string.o",
+      "-I/home/main/engine/C-lib/include"
+    ],
+    "directory": "/home/main/engine/C-lib",
+    "output": "/home/main/engine/C-lib/build/string.o"
+  }
+  {
+    "file": "/home/main/engine/C-lib/src/string.c",
+    "arguments": [
+      "/usr/bin/gcc",
+      "-O2",
+      "-fPIC",
+      "-c",
+      "/home/main/engine/C-lib/src/dstring.c",
+      "-o",
+      "/home/main/engine/C-lib/build/dstring.o",
+      "-I/home/main/engine/C-lib/include"
+    ],
+    "directory": "/home/main/engine/C-lib",
+    "output": "/home/main/engine/C-lib/build/dstring.o"
+  }
+]
